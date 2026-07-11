@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>DEVCONF 2026 | Official Website</title>
+    <link rel="stylesheet" href="./style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
 </head>
@@ -12,118 +13,99 @@
 <body>
     <main>
         <section>
-            <nav>
-                <h1>
-                    <a href="./logo-mini.png">DEVCONF 2026</a>
+            <nav class="navbar">
+                <h1 class="logo">
+                    <a href="#">DEVCONF 2026</a>
                 </h1>
-                <ul>
+                <ul class="menu">
                     <li><a href="Speakers">Speakers</a></li>
                     <li><a href="Schedule">Schedule</a></li>
                     <li><a href="Tracks">Tracks</a></li>
                     <li><a href="Venue">Venue</a></li>
                     <li><a href="Blog">Blog</a></li>
                 </ul>
-                <button>Register Now</button>
+                <button class="button">Register Now</button>
             </nav>
         </section>
         <section class="Hero">
-            <h1>Code.<span><i>Connect</i></span>.Create</h1>
-            <p>Experience the biggest developer conference where innovators share ideas, build connections, and create
+            <h1 class="banner">Code.<span><i>Connect</i></span>.Create</h1>
+            <p class="text">Experience the biggest developer conference where innovators share ideas, build connections,
+                and create
                 amazing solutions.</p>
-            <button>Register Now</button>
+            <button class="hero button">Register Now</button>
         </section>
-        <section class="card">
-            <h2>Meet the Speakers</h2>
-            <div>
-                <img src="./andrej.png" alt="andrej">
-                <span>AI / ML</span>
-                <h3>Rabbi</h3>
-                <p>AI Engineer, Google</p>
+        <section class="speakers">
+
+            <h2 class="title">Meet the Speakers</h2>
+
+            <div class="speaker-container">
+
+                <div class="speaker-card">
+                    <img src="./andrej.png" alt="andrej">
+                    <span class="ti">AI / ML</span>
+                    <h3>Rabbi</h3>
+                    <p>AI Engineer, Google</p>
+                </div>
+
+                <div class="speaker-card">
+                    <img src="./demis.png" alt="demis">
+                    <span class="ti">Cloud</span>
+                    <h3>Touhid</h3>
+                    <p>Cloud Architect, Google</p>
+                </div>
+
+                <div class="speaker-card">
+                    <img src="./gary.png" alt="gary">
+                    <span class="ti">Frontend</span>
+                    <h3>Mashrafee</h3>
+                    <p>Frontend Developer, Google</p>
+                </div>
+
+                <div class="speaker-card">
+                    <img src="./mustafa.png" alt="mustafa">
+                    <span class="ti">Frontend Developer</span>
+                    <h3>Yeasin</h3>
+                    <p>Security Expert, Google</p>
+                </div>
+
             </div>
-            <div>
-                <img src="./demis.png" alt="demis">
-                <span>Cloud</span>
-                <h3>Touhid</h3>
-                <p>Cloud Architect, Google</p>
-            </div>
-            <div>
-                <img src="./gary.png" alt="gary">
-                <span>Frontend</span>
-                <h3>Mashrafee</h3>
-                <p>Frontend Developer, Google</p>
-            </div>
-            <div>
-                <img src="./mustafa.png" alt="mustafa">
-                <span>Frontend Developer</span>
-                <h3>Yeasin</h3>
-                <p>Security Expert, Google</p>
-            </div>
+
         </section>
-        <header>
+        <header class="pricing-header">
             <h1>Secure Your Spot</h1>
             <p>Find the perfect plan for your needs.</p>
         </header>
         <section class="pricing-container">
-            <div class="card">
+            <div class="pricing-card">
                 <h2>Standard</h2>
                 <h3>$90/month</h3>
-                <ul>
+                <ul class="i">
                     <li>5 Projects</li>
                     <li>10 GB Storage</li>
                     <li>Email Support</li>
                 </ul>
-                <button>Register Now</button><br>
+                <button class="pricing-button">Register Now</button>
             </div>
-            <div class="card">
+            <div class="pricing-card active">
                 <h2>Pro</h2>
                 <h3>$200/month</h3>
-                <ul>
+                <ul class="i">
                     <li>20 Projects</li>
                     <li>100 GB Storage</li>
                     <li>Priority Support</li>
                 </ul>
-                <button>Register Now</button>
-                <span></span>
+                <button class="pricing-btn">Register Now</button>
             </div>
-            <div class="card">
+            <div class="pricing-card">
                 <h2>Team</h2>
                 <h3>$390/month</h3>
-                <ul>
+                <ul class="i">
                     <li>Unlimited Projects</li>
                     <li>1 TB Storage</li>
                     <li>24/7 Support</li>
                 </ul>
-                <button>Register Now</button>
+                <button class="pricing-button">Register Now</button>
             </div>
-        </section>
-        <section class="table-section">
-            <h2>Compare Plans</h2>
-            <table class="op">
-                <tr>
-                    <td>Feature</td>
-                    <td>Standard</td>
-                    <td>Pro</td>
-                    <td>Team</td>
-                </tr>
-                <tr>
-                    <td>Storage</td>
-                    <td>10 GB </td>
-                    <td>100 GB</td>
-                    <td>1 TB</td>
-                </tr>
-                <tr>
-                    <td>Support</td>
-                    <td>Email</td>
-                    <td>Priority</td>
-                    <td>24/7</td>
-                </tr>
-                <tr>
-                    <td>Projects</td>
-                    <td>5</td>
-                    <td>20</td>
-                    <td>Unlimited</td>
-                </tr>
-            </table>
         </section>
         <section class="Top-section">
             <h2>Frequently Asked Questions</h2>
@@ -148,20 +130,30 @@
                 </div>
             </div>
         </section>
-        <section>
-            <footer>
-                <div>
-                    <a href="./footer-logo.png">DEVCONF 2026</a>
-                    <ul>
-                        <li><i class="fa-brands fa-facebook"></i></li>
-                        <li><i class="fa-brands fa-instagram"></i></li>
-                        <li><i class="fa-brands fa-github"></i></li>
-                    </ul>
-                </div>
-                    <hr>
-                    <p>© 2026 DEVCONF. All rights reserved.</p>
-            </footer>
-        </section>
+        <footer class="footer">
+            <div class="doc">
+                <a href="index.html" class="robot">DEVCONF 2026</a>
+                <ul class="icon">
+                    <li>
+                        <a href="#">
+                            <i class="fa-brands fa-facebook"></i>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+            <hr>
+            <p class="copy">© 2026 DEVCONF. All rights reserved.</p>
+        </footer>
     </main>
 </body>
 
